@@ -218,6 +218,50 @@
   }
   .job li:last-child{ margin-bottom:0; }
 
+  /* ---------- EARLIER CAREER (condensed) ---------- */
+  .earlier-career{
+    margin-top:8px;
+    padding-top:28px;
+    border-top:1px dashed var(--line);
+  }
+  .earlier-label{
+    font-size:12px;
+    font-weight:600;
+    color:var(--slate);
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    margin:0 0 18px;
+  }
+  .earlier-row{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:16px;
+    margin-bottom:16px;
+  }
+  .earlier-row:last-child{ margin-bottom:0; }
+  @media (max-width:560px){
+    .earlier-row{ grid-template-columns:1fr; gap:4px; }
+  }
+  .earlier-meta{
+    font-size:13.5px;
+    font-weight:600;
+    color:var(--ink);
+    line-height:1.4;
+  }
+  .earlier-meta span{
+    display:block;
+    font-size:12.5px;
+    font-weight:400;
+    color:var(--slate);
+    margin-top:2px;
+  }
+  .earlier-row p{
+    font-size:14px;
+    color:var(--ink-soft);
+    line-height:1.55;
+    margin:0;
+  }
+
   /* ---------- FEATURED BUILD ---------- */
   .build-card{
     background:var(--paper-raised);
@@ -310,7 +354,7 @@
     </div>
 
     <p class="hero-pitch">I turn regulatory complexity into shipped, revenue-generating banking products.</p>
-    <p class="hero-sub">Nine-plus years leading roadmap and delivery for digital banking platforms at CIBC, BMO, Scotiabank, and RBC &mdash; building the business case alongside the backlog, and closing the operational gaps that were costing programs the most. I also ship working software independently when a real problem calls for it.</p>
+    <p class="hero-sub">Nine-plus years building product from the ground up &mdash; from business development and product marketing in Mumbai to national digital-adoption programs and senior product leadership in Toronto, across eight financial institutions including CIBC, BMO, Scotiabank, and RBC. I build the business case alongside the backlog, close the operational gaps costing programs the most, and ship working software independently when a real problem calls for it.</p>
 
     <div class="hero-links">
       <a class="pill-link primary" href="mailto:debanjanbhattacharjee29@gmail.com">Email</a>
@@ -403,6 +447,53 @@
           <li>Iteratively tested and debugged the tool across iOS and desktop platform constraints, from native file-handling limits to real Word-document generation, to reach a reliable system now in weekly production use.</li>
           <li>A working example of end-to-end ownership, from spotting a real problem through shipping a working product &mdash; the builder instinct increasingly expected of product leaders at technical organizations.</li>
         </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-dates">Sep 2024 &mdash; Jul 2025</div>
+      <div>
+        <h3 class="job-role">Product Specialist, Personal Banking &mdash; Digital Tools &amp; Enablement</h3>
+        <p class="job-org">Scotiabank &middot; Toronto, Canada</p>
+        <ul>
+          <li>Served as personal banking subject-matter expert for an AI-powered search tool, validating workflows and requirements that cut banker search time by 30%, verified through a three-month time-motion study.</li>
+          <li>Drove cross-functional alignment across Product, Risk, Business, and Technology; co-led launch webinars reaching 5,000+ staff across 50+ regions.</li>
+          <li>Ran an A/B test on welcome-email video placement; the winning variant drove a clear lift in click-through to web login.</li>
+          <li>Gathered and documented requirements from business, design, and technology stakeholders, using funnel and adoption analytics in Excel to prioritize the backlog.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-dates">Oct 2022 &mdash; Aug 2024</div>
+      <div>
+        <h3 class="job-role">Product Specialist, Digital Adoption &amp; National Enablement</h3>
+        <p class="job-org">Royal Bank of Canada &middot; Toronto, Canada</p>
+        <ul>
+          <li>Led a national cross-functional program of 20 team members across Engineering, Analytics, Sales, and Customer Service, delivering 100% program completion on time and within budget &mdash; earning the VP's New Leader Award.</li>
+          <li>Led a regional enablement program that drove a 30% increase in digital channel adoption.</li>
+          <li>Partnered with Risk, Compliance, Digital, and Operations to modernize acquisition and servicing workflows in a regulated environment, reducing manual processing time.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="earlier-career">
+      <p class="earlier-label">Earlier career &mdash; India</p>
+      <div class="earlier-row">
+        <div class="earlier-meta">Senior Manager, Digital Payments &amp; Transaction Banking<br><span>Kotak Bank &middot; Mumbai &middot; Jun 2021 &ndash; Jun 2022</span></div>
+        <p>Cut payment failures 25%, lifted straight-through processing 30%, and grew digital transaction usage 20% year-over-year across online banking channels.</p>
+      </div>
+      <div class="earlier-row">
+        <div class="earlier-meta">Product Marketing Manager<br><span>Axis Bank &middot; Mumbai &middot; Aug 2019 &ndash; May 2021</span></div>
+        <p>Improved CSAT by 20% and reduced escalations by translating user insight into prioritized product improvements.</p>
+      </div>
+      <div class="earlier-row">
+        <div class="earlier-meta">Product Marketing Associate<br><span>HDFC Bank &middot; Mumbai &middot; Jul 2018 &ndash; Jun 2019</span></div>
+        <p>Grew product engagement 18% through enablement assets and product communication frameworks.</p>
+      </div>
+      <div class="earlier-row">
+        <div class="earlier-meta">Business Development Manager<br><span>ICICI Securities &middot; Mumbai &middot; Jan 2017 &ndash; Jul 2018</span></div>
+        <p>Grew product adoption 15% by driving structured onboarding and sales enablement initiatives.</p>
       </div>
     </div>
   </section>
